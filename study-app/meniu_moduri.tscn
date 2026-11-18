@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://b2al5j8rvcud1"]
+
+[ext_resource type="Script" uid="uid://cqghdqhx6lnfd" path="res://meniu_moduri.gd" id="1_gx7n0"]
+[ext_resource type="Texture2D" uid="uid://daag7tqexmnwd" path="res://Interior_Cabana.jpg" id="1_hh7t5"]
+[ext_resource type="Texture2D" uid="uid://bwfkj60s2dept" path="res://Papirus.png" id="2_trvq2"]
+[ext_resource type="Texture2D" uid="uid://cshnbdq1p45c" path="res://Vrajitor.png" id="2_wh3ko"]
+[ext_resource type="Texture2D" uid="uid://c3fc7xb3ghmf0" path="res://Notes.png" id="3_puvdd"]
+[ext_resource type="Texture2D" uid="uid://dd2axai33txvw" path="res://Flashcard.png" id="4_2q86t"]
+[ext_resource type="Texture2D" uid="uid://x4lmoxg5lwj5" path="res://Mod_Focus.png" id="6_gx7n0"]
+[ext_resource type="Texture2D" uid="uid://bjr1dyi0fmuc8" path="res://Exit_Button.png" id="7_3gf01"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_trvq2"]
+atlas = ExtResource("2_wh3ko")
+region = Rect2(0, 0, 137, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gx7n0"]
+atlas = ExtResource("2_wh3ko")
+region = Rect2(137, 0, 137, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3gf01"]
+atlas = ExtResource("2_wh3ko")
+region = Rect2(274, 0, 137, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mgjeo"]
+atlas = ExtResource("2_wh3ko")
+region = Rect2(548, 0, 137, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_abeuq"]
+atlas = ExtResource("2_wh3ko")
+region = Rect2(685, 192, 137, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qeyuh"]
+atlas = ExtResource("2_wh3ko")
+region = Rect2(685, 0, 137, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3627e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_trvq2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gx7n0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3gf01")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mgjeo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_abeuq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qeyuh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 2.0
+}]
+
+[node name="MeniuModuri" type="Control" unique_id=1228248734]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gx7n0")
+
+[node name="Interiorcabana" type="TextureRect" parent="." unique_id=793855148]
+layout_mode = 0
+offset_left = -5.0
+offset_top = 2.0
+offset_right = 1150.0
+offset_bottom = 650.0
+mouse_filter = 2
+texture = ExtResource("1_hh7t5")
+expand_mode = 1
+
+[node name="Papirus" type="TextureRect" parent="." unique_id=623576873]
+layout_mode = 0
+offset_left = 155.0
+offset_top = -59.0
+offset_right = 969.0
+offset_bottom = 403.0
+mouse_filter = 2
+texture = ExtResource("2_trvq2")
+expand_mode = 1
+
+[node name="Vrajitor" type="AnimatedSprite2D" parent="." unique_id=575022004]
+position = Vector2(589, 528)
+scale = Vector2(0.8038322, 0.79557276)
+sprite_frames = SubResource("SpriteFrames_3627e")
+autoplay = "default"
+frame_progress = 0.7950112
+
+[node name="Notes" type="Button" parent="." unique_id=551115931]
+layout_mode = 0
+offset_left = 338.0
+offset_top = 143.0
+offset_right = 777.0
+offset_bottom = 204.0
+button_mask = 7
+icon = ExtResource("3_puvdd")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Flashcard" type="Button" parent="." unique_id=1077661736]
+layout_mode = 0
+offset_left = 340.0
+offset_top = 77.0
+offset_right = 778.0
+offset_bottom = 139.0
+button_mask = 7
+icon = ExtResource("4_2q86t")
+expand_icon = true
+
+[node name="Modfocus" type="Button" parent="." unique_id=1429905817]
+layout_mode = 0
+offset_left = 350.0
+offset_top = 214.0
+offset_right = 769.0
+offset_bottom = 276.0
+button_mask = 7
+icon = ExtResource("6_gx7n0")
+expand_icon = true
+
+[node name="Exit" type="Button" parent="." unique_id=1466121293]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 527.0
+offset_right = 288.0
+offset_bottom = 610.0
+button_mask = 7
+icon = ExtResource("7_3gf01")
+expand_icon = true
+
+[node name="FadeRect" type="ColorRect" parent="." unique_id=1873188277]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = 2.0
+offset_right = -4.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
