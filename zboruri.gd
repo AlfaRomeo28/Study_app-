@@ -6,7 +6,7 @@ const MENU_SCENE := "res://meniu_moduri.tscn" # verifica numele exact al fisieru
 
 var CHECK_SECONDS := 30.0 * 60.0       # mesajul apare O SINGURA DATA, la 30 min
 var MAX_SECONDS := 3.0 * 60.0 * 60.0   # sesiune maxima: 3 ore
-var BIOME_SECONDS := 40.0              # cat timp sta pe fiecare peisaj
+var BIOME_SECONDS := 10.0              # cat timp sta pe fiecare peisaj
 var FADE_TIME := 6.0                   # durata trecerii dintre peisaje
 const ZOOM_AMOUNT := 1.06              # zoom lent pe fiecare peisaj
 const DIVE_TIME := 1.8                 # cat dureaza coborarea dragonului inainte de fade

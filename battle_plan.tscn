@@ -1,0 +1,220 @@
+[gd_scene format=3 uid="uid://44dvt4f6lll6"]
+
+[ext_resource type="Script" uid="uid://bjdmmfikmu8qo" path="res://battle_plan.gd" id="1_27vtf"]
+[ext_resource type="Texture2D" uid="uid://bvhg7g4wlivi0" path="res://Gemini_Generated_Image_uckb21uckb21uckb.jpg" id="1_p7cwl"]
+[ext_resource type="Texture2D" uid="uid://bjr1dyi0fmuc8" path="res://Exit_Button.png" id="2_27vtf"]
+[ext_resource type="Texture2D" uid="uid://cwfjlh3tamou2" path="res://Save-bttn.png" id="3_cfbvu"]
+[ext_resource type="Texture2D" uid="uid://bk3mvytlse8nk" path="res://Gemini_Generated_Image_qlyqqiqlyqqiqlyq.jpg" id="4_yw12a"]
+[ext_resource type="Texture2D" uid="uid://d3cw0mjqw8ct4" path="res://Yes_bttn.png" id="5_8vb1i"]
+[ext_resource type="Texture2D" uid="uid://bldcnh12kw1vi" path="res://No_bttn.png" id="6_6ghmj"]
+[ext_resource type="Texture2D" uid="uid://dopsyixxnbeh7" path="res://Pally.png" id="8_cfbvu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_27vtf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cfbvu"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yw12a"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8vb1i"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6ghmj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q4y3n"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mrclf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q7dg0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rxvq3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yw12a"]
+atlas = ExtResource("8_cfbvu")
+region = Rect2(161, 500, 161, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8vb1i"]
+atlas = ExtResource("8_cfbvu")
+region = Rect2(322, 500, 161, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ghmj"]
+atlas = ExtResource("8_cfbvu")
+region = Rect2(0, 600, 215, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q4y3n"]
+atlas = ExtResource("8_cfbvu")
+region = Rect2(236, 600, 236, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mrclf"]
+atlas = ExtResource("8_cfbvu")
+region = Rect2(450, 600, 225, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7dg0"]
+atlas = ExtResource("8_cfbvu")
+region = Rect2(675, 600, 225, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxvq3"]
+atlas = ExtResource("8_cfbvu")
+region = Rect2(0, 400, 184, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jgavj"]
+atlas = ExtResource("8_cfbvu")
+region = Rect2(0, 0, 184, 141)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_umw4q"]
+atlas = ExtResource("8_cfbvu")
+region = Rect2(169, 0, 169, 141)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eata0"]
+atlas = ExtResource("8_cfbvu")
+region = Rect2(825, 0, 165, 141)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mqusp"]
+animations = [{
+"frames": [{
+"duration": 5.0,
+"texture": SubResource("AtlasTexture_yw12a")
+}, {
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_8vb1i")
+}, {
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_6ghmj")
+}, {
+"duration": 3.0,
+"texture": SubResource("AtlasTexture_q4y3n")
+}, {
+"duration": 2.0,
+"texture": SubResource("AtlasTexture_mrclf")
+}, {
+"duration": 1.7,
+"texture": SubResource("AtlasTexture_q7dg0")
+}, {
+"duration": 1.5,
+"texture": SubResource("AtlasTexture_rxvq3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jgavj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_umw4q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eata0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 2.0
+}]
+
+[node name="To_do_list" type="Control" unique_id=690091891]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_27vtf")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=827609302]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_p7cwl")
+expand_mode = 1
+
+[node name="Exit" type="Button" parent="." unique_id=701197715]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 562.0
+offset_right = 231.0
+offset_bottom = 629.0
+button_mask = 7
+icon = ExtResource("2_27vtf")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Save" type="Button" parent="." unique_id=1474285857]
+layout_mode = 0
+offset_left = 959.0
+offset_top = 561.0
+offset_right = 1131.0
+offset_bottom = 627.0
+button_mask = 7
+icon = ExtResource("3_cfbvu")
+expand_icon = true
+
+[node name="To_do" type="LineEdit" parent="." unique_id=252417556]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 218.0
+offset_right = 418.0
+offset_bottom = 525.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_27vtf")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_cfbvu")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_yw12a")
+
+[node name="In_the_proc" type="LineEdit" parent="." unique_id=1254225637]
+layout_mode = 0
+offset_left = 431.0
+offset_top = 217.0
+offset_right = 732.0
+offset_bottom = 532.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_8vb1i")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_6ghmj")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_q4y3n")
+
+[node name="Done" type="LineEdit" parent="." unique_id=1525864866]
+layout_mode = 0
+offset_left = 752.0
+offset_top = 214.0
+offset_right = 1031.0
+offset_bottom = 535.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_mrclf")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_q7dg0")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rxvq3")
+
+[node name="Pally" type="AnimatedSprite2D" parent="." unique_id=2090466887]
+position = Vector2(1044, 536)
+scale = Vector2(0.5496894, 0.65)
+sprite_frames = SubResource("SpriteFrames_mqusp")
+frame = 4
+frame_progress = 0.8101054
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=773353832]
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="areyousure" type="TextureRect" parent="." unique_id=1608771438]
+visible = false
+layout_mode = 1
+offset_left = 282.0
+offset_top = 126.0
+offset_right = 884.0
+offset_bottom = 473.0
+mouse_filter = 2
+texture = ExtResource("4_yw12a")
+expand_mode = 1
+
+[node name="Yes" type="Button" parent="areyousure" unique_id=879528862]
+layout_mode = 0
+offset_left = 119.0
+offset_top = 194.0
+offset_right = 284.0
+offset_bottom = 287.0
+icon = ExtResource("5_8vb1i")
+expand_icon = true
+
+[node name="No" type="Button" parent="areyousure" unique_id=1884926874]
+layout_mode = 0
+offset_left = 324.0
+offset_top = 194.0
+offset_right = 470.0
+offset_bottom = 284.0
+icon = ExtResource("6_6ghmj")
+expand_icon = true
