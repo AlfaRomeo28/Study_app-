@@ -1,8 +1,8 @@
 extends Control
 
 
-const SCENE_FLASHCARD := "res://Flashcard.tscn"
-const SCENE_NOTES := "res://Notes.tscn"
+const SCENE_FLASHCARD := "res://study_modules/flashcards.tscn"
+const SCENE_NOTES := "res://study_modules/notes.tscn"
 const SCENE_FOCUS := "res://Focus.tscn"
 
 

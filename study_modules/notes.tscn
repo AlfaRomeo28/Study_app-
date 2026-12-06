@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://b3a5t1547cu13"]
+
+[ext_resource type="Script" uid="uid://huydjdmpdjmc" path="res://study_modules/notes.gd" id="1_q13w2"]
+
+[node name="Notes" type="Control" unique_id=1285842213]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_q13w2")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=848705630]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1043319124]
+layout_mode = 2
+
+[node name="TopBar" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1926913009]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="MarginContainer/VBoxContainer/TopBar" unique_id=1265778966]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Back
+"
+
+[node name="NewNoteButton" type="Button" parent="MarginContainer/VBoxContainer/TopBar" unique_id=1167519851]
+unique_name_in_owner = true
+layout_mode = 2
+text = "New Note
+"
+
+[node name="SaveButton" type="Button" parent="MarginContainer/VBoxContainer/TopBar" unique_id=1592154265]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Save
+"
+
+[node name="DeleteButton" type="Button" parent="MarginContainer/VBoxContainer/TopBar" unique_id=1793144019]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Delete"
+
+[node name="ContentBox" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=921295925]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="NotesList" type="ItemList" parent="MarginContainer/VBoxContainer/ContentBox" unique_id=136244823]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="EditorBox" type="VBoxContainer" parent="MarginContainer/VBoxContainer/ContentBox" unique_id=1743968693]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
+
+[node name="TitleInput" type="LineEdit" parent="MarginContainer/VBoxContainer/ContentBox/EditorBox" unique_id=433361362]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ContentInput" type="TextEdit" parent="MarginContainer/VBoxContainer/ContentBox/EditorBox" unique_id=447782634]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3

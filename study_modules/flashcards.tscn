@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://b6tnlppsnhthw"]
+
+[ext_resource type="Script" uid="uid://v6dg3urn2jh4" path="res://study_modules/flashcards.gd" id="1_qh14t"]
+
+[node name="Flashcards" type="Control" unique_id=1196804808]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qh14t")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1780341245]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=64646682]
+layout_mode = 2
+
+[node name="TopBar" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=914613928]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="MarginContainer/VBoxContainer/TopBar" unique_id=967831355]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Back"
+
+[node name="ToggleModeButton" type="Button" parent="MarginContainer/VBoxContainer/TopBar" unique_id=1182703916]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="StudyBox" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1431026175]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ProgressLabel" type="Label" parent="MarginContainer/VBoxContainer/StudyBox" unique_id=1810234288]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="CardPanel" type="PanelContainer" parent="MarginContainer/VBoxContainer/StudyBox" unique_id=553757830]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CardLabel" type="Label" parent="MarginContainer/VBoxContainer/StudyBox/CardPanel" unique_id=496825243]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="FlipButton" type="Button" parent="MarginContainer/VBoxContainer/StudyBox" unique_id=1870878770]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Arată răspunsul"
+
+[node name="AnswerButtons" type="HBoxContainer" parent="MarginContainer/VBoxContainer/StudyBox" unique_id=1273736856]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="AgainButton" type="Button" parent="MarginContainer/VBoxContainer/StudyBox/AnswerButtons" unique_id=688078737]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Mai repet"
+
+[node name="GoodButton" type="Button" parent="MarginContainer/VBoxContainer/StudyBox/AnswerButtons" unique_id=1195931313]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Am știut"
+
+[node name="ManageBox" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=240916656]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="QuestionInput" type="LineEdit" parent="MarginContainer/VBoxContainer/ManageBox" unique_id=1163399746]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="AnswerInput" type="TextEdit" parent="MarginContainer/VBoxContainer/ManageBox" unique_id=806787893]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="AddCardButton" type="Button" parent="MarginContainer/VBoxContainer/ManageBox" unique_id=1844540185]
+unique_name_in_owner = true
+layout_mode = 2
+text = "+Adaugă card"
+
+[node name="CardsList" type="ItemList" parent="MarginContainer/VBoxContainer/ManageBox" unique_id=877799360]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="DeleteCardButton" type="Button" parent="MarginContainer/VBoxContainer/ManageBox" unique_id=886825585]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Șterge selecția"
