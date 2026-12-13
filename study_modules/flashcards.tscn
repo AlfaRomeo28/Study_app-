@@ -17,11 +17,8 @@ region_rect = Rect2(947, 383, 826, 262)
 texture = ExtResource("3_qrqjl")
 region_rect = Rect2(131, 156, 621, 316)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fecqe"]
-load_path = "res://.godot/imported/Butoane.jpg-d2dd930f16b0212d919ea4ea8f58dc50.ctex"
-
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nwfnu"]
-texture = SubResource("CompressedTexture2D_fecqe")
+texture = ExtResource("3_qrqjl")
 region_rect = Rect2(131, 156, 621, 316)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oqddn"]

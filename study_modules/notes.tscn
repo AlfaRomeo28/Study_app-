@@ -13,22 +13,16 @@ texture = ExtResource("3_3dhbi")
 region_rect = Rect2(131, 156, 621, 316)
 modulate_color = Color(1, 0.9490196, 0.69803923, 1)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ny1kb"]
-load_path = "res://.godot/imported/Butoane.jpg-d2dd930f16b0212d919ea4ea8f58dc50.ctex"
-
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pcmse"]
-texture = SubResource("CompressedTexture2D_ny1kb")
+texture = ExtResource("3_3dhbi")
 region_rect = Rect2(125, 927, 1497, 280)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_g08yy"]
 texture = ExtResource("3_3dhbi")
 region_rect = Rect2(147, 935, 1466, 273)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3dhbi"]
-load_path = "res://.godot/imported/Butoane.jpg-d2dd930f16b0212d919ea4ea8f58dc50.ctex"
-
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3rp7p"]
-texture = SubResource("CompressedTexture2D_3dhbi")
+texture = ExtResource("3_3dhbi")
 region_rect = Rect2(147, 935, 1466, 273)
 modulate_color = Color(1, 0.9490196, 0.69803923, 1)
 
@@ -36,44 +30,38 @@ modulate_color = Color(1, 0.9490196, 0.69803923, 1)
 texture = ExtResource("3_3dhbi")
 region_rect = Rect2(147, 935, 1466, 273)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_g08yy"]
-load_path = "res://.godot/imported/Butoane.jpg-d2dd930f16b0212d919ea4ea8f58dc50.ctex"
-
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l0mh0"]
-texture = SubResource("CompressedTexture2D_g08yy")
+texture = ExtResource("3_3dhbi")
 region_rect = Rect2(115, 1271, 1093, 297)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mx5j0"]
-texture = SubResource("CompressedTexture2D_g08yy")
+texture = ExtResource("3_3dhbi")
 region_rect = Rect2(115, 1271, 1093, 297)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_blf11"]
-texture = SubResource("CompressedTexture2D_g08yy")
+texture = ExtResource("3_3dhbi")
 region_rect = Rect2(115, 1271, 1093, 297)
 modulate_color = Color(1, 0.9490196, 0.69803923, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ri4i8"]
-texture = SubResource("CompressedTexture2D_g08yy")
+texture = ExtResource("3_3dhbi")
 region_rect = Rect2(115, 1271, 1093, 297)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pcmse"]
-load_path = "res://.godot/imported/Butoane.jpg-d2dd930f16b0212d919ea4ea8f58dc50.ctex"
-
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_if3i1"]
-texture = SubResource("CompressedTexture2D_pcmse")
+texture = ExtResource("3_3dhbi")
 region_rect = Rect2(1317, 1279, 1093, 297)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_senwq"]
-texture = SubResource("CompressedTexture2D_pcmse")
+texture = ExtResource("3_3dhbi")
 region_rect = Rect2(1317, 1279, 1093, 297)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cmuou"]
-texture = SubResource("CompressedTexture2D_pcmse")
+texture = ExtResource("3_3dhbi")
 region_rect = Rect2(1317, 1279, 1093, 297)
 modulate_color = Color(1, 0.9490196, 0.69803923, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qsu01"]
-texture = SubResource("CompressedTexture2D_pcmse")
+texture = ExtResource("3_3dhbi")
 region_rect = Rect2(1317, 1279, 1093, 297)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pcmse"]
