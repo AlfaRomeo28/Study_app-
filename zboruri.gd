@@ -1,8 +1,9 @@
 extends Node2D
 
 # ---------------- SETARI ----------------
-const TEST_MODE := false                   # true = timpi scurti, ca sa testezi rapid
+const TEST_MODE := false         # true = timpi scurti, ca sa testezi rapid
 const MENU_SCENE := "res://meniu_moduri.tscn" # verifica numele exact al fisierului
+const MiniFereastra := preload("res://mini_fereastra.gd")
 
 var CHECK_SECONDS := 30.0 * 60.0       # mesajul apare O SINGURA DATA, la 30 min
 var MAX_SECONDS := 3.0 * 60.0 * 60.0   # sesiune maxima: 3 ore
@@ -34,6 +35,7 @@ var dragon_base_pos := Vector2.ZERO
 var dragon_base_scale := Vector2.ONE
 var base_scales := {}
 var question_text := ""
+var mini_fer := MiniFereastra.new()
 
 @onready var backgrounds: Node2D = $Backgrounds
 @onready var biomes: Array[CanvasItem] = [
@@ -106,6 +108,9 @@ func _ready() -> void:
 	btn_pause.pressed.connect(_on_pause)
 	btn_continue.pressed.connect(_on_continue)
 
+	add_child(mini_fer)
+	mini_fer.pauza_ceruta.connect(_on_pause)
+
 	_update_clock()
 	_start_flying()
 
@@ -133,7 +138,10 @@ func _fit_to_screen(node: CanvasItem, view: Vector2) -> void:
 
 
 func _process(delta: float) -> void:
-	if state != State.FLYING:
+	_update_mini()
+
+	# timpul merge si cat timp intrebarea asteapta raspuns
+	if state != State.FLYING and state != State.ASKING:
 		return
 
 	flight_time += delta
@@ -149,6 +157,19 @@ func _process(delta: float) -> void:
 	elif not question_asked and flight_time >= CHECK_SECONDS:
 		question_asked = true
 		_ask_question()
+
+
+func _update_mini() -> void:
+	var status := "Zbor"
+	match state:
+		State.ASKING:
+			status = "30 min! Vrei o pauză?"
+		State.RESTING:
+			status = "Pauză"
+		State.FINISHED:
+			status = "Sesiune gata"
+	var poate_pauza := not busy and (state == State.FLYING or state == State.ASKING)
+	mini_fer.actualizeaza(clock.text, status, poate_pauza)
 
 
 func _update_clock() -> void:
@@ -274,6 +295,7 @@ func _ask_question() -> void:
 	state = State.ASKING
 	message.text = question_text
 	panel.show()
+	mini_fer.notifica("Au trecut 30 de minute. Intra in aplicatie daca vrei o pauza.")
 
 
 # 1) animatia down  2) fade la negru  3) arata destinatia  4) fade inapoi
@@ -336,6 +358,7 @@ func _on_exit() -> void:
 
 
 func _finish_session() -> void:
+	mini_fer.notifica("Sesiunea s-a terminat. E timpul pentru odihna!")
 	busy = true
 	panel.hide()
 	_show_buttons(false, false, false)

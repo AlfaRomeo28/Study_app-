@@ -4,6 +4,8 @@ const SAVE_PATH := "user://todo_board.json"
 const TEXT_COLOR := Color("3b1a12")
 const FOCUS_SCENE := "res://Focus.tscn"  # verifică numele exact al scenei tale
 const FADE_TIME := 0.8
+const MOVE_DELAY := 0.4  # cât timp se vede tăiat înainte să se mute
+const NEXT_COLUMN := {"todo": "progress", "progress": "done"}
 
 @onready var columns := {
 	"todo": $To_do,
@@ -56,7 +58,7 @@ func _on_yes() -> void:
 
 func _on_no() -> void:
 	confirm_panel.hide()
-	_fade_and_leave() # iese fără salvare
+	_fade_and_leave()  # iese fără salvare
 
 func _fade_and_leave() -> void:
 	fade_rect.mouse_filter = Control.MOUSE_FILTER_STOP  # blochează click-urile în timpul fade-ului
@@ -94,7 +96,7 @@ func _add_task(text: String, key: String) -> void:
 	text = text.strip_edges()
 	if text.is_empty():
 		return
-	data[key].append({"text": text, "done": false})
+	data[key].append({"text": text, "done": key == "done"})
 	inputs[key].clear()
 	refresh(key)
 
@@ -109,7 +111,8 @@ func refresh(key: String) -> void:
 
 		var check := CheckBox.new()
 		check.button_pressed = task["done"]
-		check.toggled.connect(_on_toggled.bind(key, i))
+		check.disabled = task["done"]  # nu mai poate fi apăsat a doua oară
+		check.toggled.connect(_on_toggled.bind(key, task))
 
 		var label := RichTextLabel.new()
 		label.bbcode_enabled = true
@@ -131,9 +134,24 @@ func refresh(key: String) -> void:
 		row.add_child(del)
 		list.add_child(row)
 
-func _on_toggled(pressed: bool, key: String, index: int) -> void:
-	data[key][index]["done"] = pressed
+func _on_toggled(pressed: bool, key: String, task: Dictionary) -> void:
+	if not pressed or not NEXT_COLUMN.has(key):
+		return
+
+	task["done"] = true
+	refresh(key)  # îl arată tăiat
+	await get_tree().create_timer(MOVE_DELAY).timeout
+
+	var index: int = data[key].find(task)
+	if index == -1:  # a fost șters între timp
+		return
+	data[key].remove_at(index)
+
+	var next: String = NEXT_COLUMN[key]
+	task["done"] = next == "done"
+	data[next].append(task)
 	refresh(key)
+	refresh(next)
 
 func _on_deleted(key: String, index: int) -> void:
 	data[key].remove_at(index)
@@ -153,3 +171,7 @@ func load_data() -> void:
 		for key in data:
 			if parsed.has(key):
 				data[key] = parsed[key]
+
+	for key in data:
+		for task in data[key]:
+			task["done"] = key == "done"
