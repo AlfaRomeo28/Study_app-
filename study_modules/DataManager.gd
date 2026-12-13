@@ -1,6 +1,7 @@
 extends Node
 
 const SAVE_PATH := "user://study_data.json"
+const REVIEW_INTERVALS := [0, 1, 3, 7, 14, 30]
 
 var data: Dictionary = {
 	"notes": [],
@@ -37,8 +38,14 @@ func load_data() -> void:
 	if typeof(parsed) == TYPE_DICTIONARY:
 		if parsed.has("notes"):
 			data["notes"] = parsed["notes"]
+			for note in data["notes"]:
+				note["updated_at"] = int(note.get("updated_at", 0))
 		if parsed.has("flashcards"):
 			data["flashcards"] = parsed["flashcards"]
+			# JSON încarcă numerele ca float; le reconvertim la int
+			for card in data["flashcards"]:
+				card["box"] = int(card.get("box", 1))
+				card["next_review_at"] = int(card.get("next_review_at", 0))
 	else:
 		push_error("Fișierul JSON este corupt.")
 
@@ -68,8 +75,6 @@ func delete_note(note_id: String) -> void:
 			data["notes"].remove_at(i)
 			save_data()
 			return
-
-const REVIEW_INTERVALS := [0, 1, 3, 7, 14, 30]
 
 func add_flashcard(question: String, answer: String) -> Dictionary:
 	var new_card := {
@@ -103,8 +108,9 @@ func review_flashcard(card_id: String, knew_it: bool) -> void:
 	for card in data["flashcards"]:
 		if card["id"] == card_id:
 			if knew_it:
-				card["box"] = min(card.get("box", 1) + 1, REVIEW_INTERVALS.size() - 1)
-				var days: int = REVIEW_INTERVALS[card["box"]]
+				var current_box: int = int(card.get("box", 1))
+				var days: int = REVIEW_INTERVALS[clampi(current_box, 1, REVIEW_INTERVALS.size() - 1)]
+				card["box"] = mini(current_box + 1, REVIEW_INTERVALS.size() - 1)
 				card["next_review_at"] = now + days * 86400
 			else:
 				card["box"] = 1
@@ -116,6 +122,6 @@ func get_due_flashcards() -> Array:
 	var now: int = int(Time.get_unix_time_from_system())
 	var due: Array = []
 	for card in data["flashcards"]:
-		if card.get("next_review_at", 0) <= now:
+		if int(card.get("next_review_at", 0)) <= now:
 			due.append(card)
 	return due
