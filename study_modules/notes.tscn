@@ -1,0 +1,198 @@
+[gd_scene format=3 uid="uid://b3a5t1547cu13"]
+
+[ext_resource type="Script" uid="uid://huydjdmpdjmc" path="res://study_modules/notes.gd" id="1_q13w2"]
+[ext_resource type="Texture2D" uid="uid://dlyh1s0a06tl3" path="res://study_modules/Fundal notite librarie.jpg" id="2_i5x00"]
+[ext_resource type="Texture2D" uid="uid://l0mc66r83dt4" path="res://study_modules/Butoane.jpg" id="3_3dhbi"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3dhbi"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(131, 156, 621, 316)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ny1kb"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(131, 156, 621, 316)
+modulate_color = Color(1, 0.9490196, 0.69803923, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pcmse"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(125, 927, 1497, 280)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_g08yy"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(147, 935, 1466, 273)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3rp7p"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(147, 935, 1466, 273)
+modulate_color = Color(1, 0.9490196, 0.69803923, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cpdmc"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(147, 935, 1466, 273)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l0mh0"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(115, 1271, 1093, 297)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mx5j0"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(115, 1271, 1093, 297)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_blf11"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(115, 1271, 1093, 297)
+modulate_color = Color(1, 0.9490196, 0.69803923, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ri4i8"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(115, 1271, 1093, 297)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_if3i1"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(1317, 1279, 1093, 297)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_senwq"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(1317, 1279, 1093, 297)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cmuou"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(1317, 1279, 1093, 297)
+modulate_color = Color(1, 0.9490196, 0.69803923, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qsu01"]
+texture = ExtResource("3_3dhbi")
+region_rect = Rect2(1317, 1279, 1093, 297)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pcmse"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.078431375, 0.05490196, 0.039215688, 0.7529412)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="Notes" type="Control" unique_id=1285842213]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_q13w2")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1843833092]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_i5x00")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=848705630]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1043319124]
+layout_mode = 2
+
+[node name="TopBar" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1926913009]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="MarginContainer/VBoxContainer/TopBar" unique_id=1265778966]
+unique_name_in_owner = true
+texture_filter = 1
+custom_minimum_size = Vector2(120, 48)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_3dhbi")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_3dhbi")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ny1kb")
+theme_override_styles/focus = SubResource("StyleBoxTexture_3dhbi")
+text = "
+"
+
+[node name="NewNoteButton" type="Button" parent="MarginContainer/VBoxContainer/TopBar" unique_id=1167519851]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_pcmse")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_g08yy")
+theme_override_styles/hover = SubResource("StyleBoxTexture_3rp7p")
+theme_override_styles/focus = SubResource("StyleBoxTexture_cpdmc")
+
+[node name="SaveButton" type="Button" parent="MarginContainer/VBoxContainer/TopBar" unique_id=1592154265]
+unique_name_in_owner = true
+texture_filter = 1
+custom_minimum_size = Vector2(120, 48)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_l0mh0")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_mx5j0")
+theme_override_styles/hover = SubResource("StyleBoxTexture_blf11")
+theme_override_styles/focus = SubResource("StyleBoxTexture_ri4i8")
+text = "
+
+"
+
+[node name="DeleteButton" type="Button" parent="MarginContainer/VBoxContainer/TopBar" unique_id=1793144019]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 48)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_if3i1")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_senwq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_cmuou")
+theme_override_styles/focus = SubResource("StyleBoxTexture_qsu01")
+
+[node name="ContentBox" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=921295925]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="NotesList" type="ItemList" parent="MarginContainer/VBoxContainer/ContentBox" unique_id=136244823]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.9019608, 0.8784314, 0.83137256, 1)
+theme_override_colors/font_selected_color = Color(1, 0.8784314, 0.4, 1)
+theme_override_styles/panel = SubResource("StyleBoxFlat_pcmse")
+
+[node name="EditorBox" type="VBoxContainer" parent="MarginContainer/VBoxContainer/ContentBox" unique_id=1743968693]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
+
+[node name="TitleInput" type="LineEdit" parent="MarginContainer/VBoxContainer/ContentBox/EditorBox" unique_id=433361362]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9019608, 0.8784314, 0.83137256, 1)
+theme_override_colors/font_placeholder_color = Color(0.65882355, 0.62352943, 0.5686275, 1)
+theme_override_colors/caret_color = Color(1, 0.8784314, 0.4, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxFlat_pcmse")
+placeholder_text = "Note Title..."
+
+[node name="ContentInput" type="TextEdit" parent="MarginContainer/VBoxContainer/ContentBox/EditorBox" unique_id=447782634]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/caret_color = Color(1, 0.8784314, 0.4, 1)
+theme_override_colors/font_color = Color(0.9019608, 0.8784314, 0.83137256, 1)
+theme_override_colors/font_placeholder_color = Color(0.65882355, 0.62352943, 0.5686275, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_pcmse")
+placeholder_text = "Start writing...
+"
