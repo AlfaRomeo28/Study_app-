@@ -1,0 +1,209 @@
+[gd_scene format=3 uid="uid://rit4gak6fd4d"]
+
+[ext_resource type="Texture2D" uid="uid://dql5pl41wtfhq" path="res://munte.jpg" id="1_3rfjq"]
+[ext_resource type="Script" uid="uid://6vxts8rqys8y" path="res://zboruri.gd" id="1_010eo"]
+[ext_resource type="Texture2D" uid="uid://bwfkj60s2dept" path="res://Papirus.png" id="1_x4hu6"]
+[ext_resource type="Texture2D" uid="uid://b4mkb71rrlwad" path="res://mare.jpg" id="2_qsoeg"]
+[ext_resource type="Texture2D" uid="uid://bs8ygrrm5gl1v" path="res://pasune.jpg" id="3_yukdw"]
+[ext_resource type="Texture2D" uid="uid://dg5m7mwqsdhff" path="res://vrajiszbor.png" id="5_010eo"]
+[ext_resource type="Texture2D" uid="uid://c04cb0gbi0b6" path="res://Popasmedieval.jpg" id="5_lycgr"]
+[ext_resource type="Texture2D" uid="uid://s3xbgmqh2427" path="res://culcat.png" id="6_vs8hp"]
+[ext_resource type="Texture2D" uid="uid://bjr1dyi0fmuc8" path="res://Exit_Button.png" id="6_vvown"]
+[ext_resource type="Texture2D" uid="uid://bd7b7gi11n6tj" path="res://Cabana.jpg" id="7_cmml2"]
+[ext_resource type="Texture2D" uid="uid://cropw72jikivi" path="res://pause.png" id="7_lycgr"]
+[ext_resource type="Texture2D" uid="uid://ce244psfjc08a" path="res://vrajijos.png" id="7_up2vy"]
+[ext_resource type="Texture2D" uid="uid://bao5yp1vmdws7" path="res://conti.png" id="8_up2vy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vs8hp"]
+atlas = ExtResource("5_010eo")
+region = Rect2(0, 0, 688, 1536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cmml2"]
+atlas = ExtResource("5_010eo")
+region = Rect2(688, 0, 688, 1536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rtcf5"]
+atlas = ExtResource("5_010eo")
+region = Rect2(1376, 0, 688, 1536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hsb87"]
+atlas = ExtResource("5_010eo")
+region = Rect2(2064, 0, 688, 1536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sa61f"]
+atlas = ExtResource("7_up2vy")
+region = Rect2(1428, 0, 714, 1536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3fbsc"]
+atlas = ExtResource("7_up2vy")
+region = Rect2(714, 0, 714, 1536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vuxb6"]
+atlas = ExtResource("7_up2vy")
+region = Rect2(0, 0, 714, 1536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g01j0"]
+atlas = ExtResource("7_up2vy")
+region = Rect2(2200, 0, 550, 1536)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3627e"]
+animations = [{
+"frames": [{
+"duration": 1.8,
+"texture": SubResource("AtlasTexture_vs8hp")
+}, {
+"duration": 1.8,
+"texture": SubResource("AtlasTexture_cmml2")
+}, {
+"duration": 1.8,
+"texture": SubResource("AtlasTexture_rtcf5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hsb87")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sa61f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3fbsc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vuxb6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g01j0")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 2.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1102202220]
+script = ExtResource("1_010eo")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1930003293]
+offset_right = 1154.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="Backgrounds" type="Node2D" parent="." unique_id=973599730]
+
+[node name="BgMunte" type="Sprite2D" parent="Backgrounds" unique_id=1050014992]
+position = Vector2(577.5625, 325.07813)
+scale = Vector2(0.41892263, 0.4230754)
+texture = ExtResource("1_3rfjq")
+
+[node name="BgMare" type="Sprite2D" parent="Backgrounds" unique_id=949944907]
+position = Vector2(1728, 323)
+scale = Vector2(0.41710573, 0.42301434)
+texture = ExtResource("2_qsoeg")
+
+[node name="BgPasune" type="Sprite2D" parent="Backgrounds" unique_id=1798521304]
+position = Vector2(2873, 327)
+scale = Vector2(0.41333574, 0.42643228)
+texture = ExtResource("3_yukdw")
+
+[node name="Restpoint" type="Sprite2D" parent="Backgrounds" unique_id=961043246]
+position = Vector2(4022.0002, 329)
+scale = Vector2(0.42187506, 0.42545572)
+texture = ExtResource("5_lycgr")
+
+[node name="culcat" type="Sprite2D" parent="Backgrounds/Restpoint" unique_id=1561380189]
+position = Vector2(-215.70447, 493.58835)
+scale = Vector2(0.29263568, 0.3142693)
+texture = ExtResource("6_vs8hp")
+
+[node name="Acasa" type="Sprite2D" parent="Backgrounds" unique_id=2070597956]
+position = Vector2(5169, 327)
+scale = Vector2(0.41092852, 0.4240723)
+texture = ExtResource("7_cmml2")
+
+[node name="dragon" type="AnimatedSprite2D" parent="." unique_id=1442896045]
+position = Vector2(181.99998, 283)
+scale = Vector2(0.33725476, 0.3113098)
+sprite_frames = SubResource("SpriteFrames_3627e")
+autoplay = "default"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1938139430]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 780.0
+offset_top = -3.0
+offset_right = 1134.0
+offset_bottom = 195.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1_x4hu6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=1383652832]
+offset_left = 892.0
+offset_top = 65.0
+offset_right = 1035.0
+offset_bottom = 127.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 36
+text = "00:00:00"
+
+[node name="exit" type="Button" parent="." unique_id=768391050]
+offset_left = 39.0
+offset_top = 559.0
+offset_right = 244.0
+offset_bottom = 630.0
+button_mask = 7
+icon = ExtResource("6_vvown")
+expand_icon = true
+
+[node name="pause" type="Button" parent="." unique_id=1400118958]
+offset_left = 470.0
+offset_top = 5.0
+offset_right = 665.0
+offset_bottom = 129.0
+button_mask = 7
+icon = ExtResource("7_lycgr")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="continue" type="Button" parent="." unique_id=933915536]
+offset_left = 901.0
+offset_top = 491.0
+offset_right = 1138.0
+offset_bottom = 644.0
+button_mask = 7
+icon = ExtResource("8_up2vy")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="PanelMesaj" type="TextureRect" parent="." unique_id=1594182145]
+offset_left = 236.0
+offset_top = 176.0
+offset_right = 868.0
+offset_bottom = 583.0
+mouse_filter = 2
+texture = ExtResource("1_x4hu6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="PanelMesaj" unique_id=1993673503]
+layout_mode = 0
+offset_left = 124.0
+offset_top = 100.0
+offset_right = 529.0
+offset_bottom = 315.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 17
+text = "A trecut o jumătate de ceas de când cutreierăm zările cunoașterii! 
+Înțelepții lumii spun
+ că atenția unui ostaș al minții atinge hotarul oboselii după acest soroc.
+ Tragem la taverna din vale pentru o clipă de răgaz sau 
+întindem aripile spre noi orizonturi?"
+autowrap_mode = 3

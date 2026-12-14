@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://c57q1qg1joijf"]
+
+[ext_resource type="Texture2D" uid="uid://c4lahdhvbmr0j" path="res://Int2.jpg" id="1_ff3yl"]
+[ext_resource type="Script" uid="uid://bamjlx4ygkd36" path="res://focus.gd" id="1_ny4nm"]
+[ext_resource type="Texture2D" uid="uid://ckksosi7021kf" path="res://Adventure.jpg" id="2_mk5qs"]
+[ext_resource type="Texture2D" uid="uid://re5fkgg25akf" path="res://Battle_Plan.jpg" id="3_8di7a"]
+[ext_resource type="Texture2D" uid="uid://jqdn8iafjfwb" path="res://Ad_button.png" id="4_n4rhx"]
+[ext_resource type="Texture2D" uid="uid://ixdwmmmciq3s" path="res://bp_button.png" id="5_ny4nm"]
+[ext_resource type="Texture2D" uid="uid://dq8udngvhvhju" path="res://Back_button.png" id="6_ru6t6"]
+
+[node name="Focus" type="Control" unique_id=1994255330]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ny4nm")
+
+[node name="Int2" type="TextureRect" parent="." unique_id=224378749]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_ff3yl")
+expand_mode = 1
+
+[node name="Adventure" type="TextureRect" parent="Int2" unique_id=2035147519]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 25.0
+offset_right = 551.0
+offset_bottom = 297.0
+mouse_filter = 2
+texture = ExtResource("2_mk5qs")
+expand_mode = 1
+
+[node name="Battle_plan" type="TextureRect" parent="Int2" unique_id=111709346]
+layout_mode = 0
+offset_left = 581.0
+offset_top = 27.0
+offset_right = 1130.0
+offset_bottom = 295.0
+mouse_filter = 2
+texture = ExtResource("3_8di7a")
+expand_mode = 1
+
+[node name="Ad_Button" type="Button" parent="." unique_id=1542352208]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 311.0
+offset_right = 443.0
+offset_bottom = 416.0
+button_mask = 7
+icon = ExtResource("4_n4rhx")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Bp_Button" type="Button" parent="." unique_id=1652199461]
+layout_mode = 0
+offset_left = 711.0
+offset_top = 314.0
+offset_right = 1046.0
+offset_bottom = 401.0
+button_mask = 7
+icon = ExtResource("5_ny4nm")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Back" type="Button" parent="." unique_id=91052998]
+layout_mode = 0
+offset_left = 875.0
+offset_top = 513.0
+offset_right = 1100.0
+offset_bottom = 609.0
+button_mask = 7
+icon = ExtResource("6_ru6t6")
+icon_alignment = 1
+expand_icon = true
+
+[node name="FadeRect" type="ColorRect" parent="." unique_id=1809086565]
+layout_mode = 0
+offset_right = 1158.0
+offset_bottom = 643.0
+color = Color(0, 0, 0, 0)
