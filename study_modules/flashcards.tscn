@@ -5,14 +5,6 @@
 [ext_resource type="Texture2D" uid="uid://l0mc66r83dt4" path="res://study_modules/Butoane.jpg" id="3_qrqjl"]
 [ext_resource type="Texture2D" uid="uid://sq6wrcwhakgj" path="res://study_modules/flash_butoane.png" id="4_fecqe"]
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_huw1c"]
-texture = ExtResource("4_fecqe")
-region_rect = Rect2(51, 383, 825, 262)
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_31mgl"]
-texture = ExtResource("4_fecqe")
-region_rect = Rect2(947, 383, 826, 262)
-
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fecqe"]
 texture = ExtResource("3_qrqjl")
 region_rect = Rect2(131, 156, 621, 316)
@@ -23,6 +15,35 @@ region_rect = Rect2(131, 156, 621, 316)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oqddn"]
 texture = ExtResource("4_fecqe")
+region_rect = Rect2(51, 383, 825, 262)
+modulate_color = Color(1, 0.9490196, 0.69803923, 1)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fecqe"]
+load_path = "res://.godot/imported/flash_butoane.png-a69cd28b38c9ca4a8ce99e6b30060c56.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_huw1c"]
+texture = SubResource("CompressedTexture2D_fecqe")
+region_rect = Rect2(51, 383, 825, 262)
+modulate_color = Color(1, 0.9490196, 0.69803923, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_31mgl"]
+texture = ExtResource("4_fecqe")
+region_rect = Rect2(51, 383, 825, 262)
+modulate_color = Color(1, 0.9490196, 0.69803923, 1)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_i70mm"]
+load_path = "res://.godot/imported/flash_butoane.png-a69cd28b38c9ca4a8ce99e6b30060c56.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0ecwt"]
+texture = SubResource("CompressedTexture2D_i70mm")
+region_rect = Rect2(51, 383, 825, 262)
+modulate_color = Color(1, 0.9490196, 0.69803923, 1)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_mvjve"]
+load_path = "res://.godot/imported/flash_butoane.png-a69cd28b38c9ca4a8ce99e6b30060c56.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5tgb2"]
+texture = SubResource("CompressedTexture2D_mvjve")
 region_rect = Rect2(51, 383, 825, 262)
 modulate_color = Color(1, 0.9490196, 0.69803923, 1)
 
@@ -137,8 +158,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_qh14t")
-style_manage_cards = SubResource("StyleBoxTexture_huw1c")
-style_study_mode = SubResource("StyleBoxTexture_31mgl")
 
 [node name="Background" type="TextureRect" parent="." unique_id=1054156362]
 texture_filter = 1
@@ -186,6 +205,11 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(120, 50)
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxTexture_oqddn")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_huw1c")
+theme_override_styles/hover = SubResource("StyleBoxTexture_31mgl")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_0ecwt")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_5tgb2")
+button_mask = 7
 
 [node name="StudyBox" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1431026175]
 unique_name_in_owner = true
@@ -255,8 +279,9 @@ theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_7kak
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="QuestionInput" type="LineEdit" parent="MarginContainer/VBoxContainer/ManageBox" unique_id=1163399746]
+[node name="QuestionInput" type="TextEdit" parent="MarginContainer/VBoxContainer/ManageBox" unique_id=761302029]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 
 [node name="AnswerInput" type="TextEdit" parent="MarginContainer/VBoxContainer/ManageBox" unique_id=806787893]

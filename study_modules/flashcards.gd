@@ -136,7 +136,9 @@ func refresh_manage_list() -> void:
 	for card in DataManager.data["flashcards"]:
 		var box_num: int = int(card.get("box", 1))
 		var next_text := _format_relative(int(card.get("next_review_at", 0)))
-		var idx: int = %CardsList.add_item(card["question"] + "  [Cutia " + str(box_num) + " · recapitulare: " + next_text + "]")
+		# intrebarile pe mai multe randuri apar pe o singura linie in lista
+		var preview: String = str(card["question"]).replace("\n", " ")
+		var idx: int = %CardsList.add_item(preview + "  [Cutia " + str(box_num) + " · recapitulare: " + next_text + "]")
 		# id-ul cardului e legat de rand, nu de pozitia lui in lista
 		%CardsList.set_item_metadata(idx, card["id"])
 
