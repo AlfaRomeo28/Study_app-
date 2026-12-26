@@ -1,0 +1,36 @@
+name: Godot CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint-gdscript:
+    name: GDScript Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install gdtoolkit
+        run: pip install gdtoolkit
+
+      - name: Run gdlint
+        run: gdlint .
+
+  check-godot-project:
+    name: Godot Headless Check
+    runs-on: ubuntu-latest
+    container:
+      image: barichello/godot-ci:4.7.2 
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Import project and check for script errors
+        run: godot --headless --path . --quit
