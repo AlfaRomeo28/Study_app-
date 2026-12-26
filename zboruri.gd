@@ -1,7 +1,7 @@
 extends Node2D
 
 # ---------------- SETARI ----------------
-const TEST_MODE := false         # true = timpi scurti, ca sa testezi rapid
+const TEST_MODE := false        # true = timpi scurti, ca sa testezi rapid
 const MENU_SCENE := "res://meniu_moduri.tscn" # verifica numele exact al fisierului
 const MiniFereastra := preload("res://mini_fereastra.gd")
 

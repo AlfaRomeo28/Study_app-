@@ -3,6 +3,11 @@
 [ext_resource type="Script" uid="uid://huydjdmpdjmc" path="res://study_modules/notes.gd" id="1_q13w2"]
 [ext_resource type="Texture2D" uid="uid://dlyh1s0a06tl3" path="res://study_modules/Fundal notite librarie.jpg" id="2_i5x00"]
 [ext_resource type="Texture2D" uid="uid://l0mc66r83dt4" path="res://study_modules/Butoane.jpg" id="3_3dhbi"]
+[ext_resource type="Texture2D" uid="uid://b6fffgik78t7n" path="res://Screenshot 2026-12-21 194457.png" id="4_pcmse"]
+[ext_resource type="Texture2D" uid="uid://bajkv62vd6mb2" path="res://Screenshot 2026-12-21 194553.png" id="5_g08yy"]
+[ext_resource type="Texture2D" uid="uid://bqk6k6ow2ufdj" path="res://Screenshot 2026-12-21 194616.png" id="6_3rp7p"]
+[ext_resource type="Texture2D" uid="uid://mfwnkt248vqd" path="res://Gemini_Generated_Image_5577496526b18fee.png" id="7_cpdmc"]
+[ext_resource type="Texture2D" uid="uid://jgro7le1tki5" path="res://study_modules/Screenshot 2026-12-26 135354.png" id="8_cpdmc"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3dhbi"]
 texture = ExtResource("3_3dhbi")
@@ -196,3 +201,51 @@ theme_override_font_sizes/font_size = 16
 theme_override_styles/normal = SubResource("StyleBoxFlat_pcmse")
 placeholder_text = "Start writing...
 "
+
+[node name="add_c" type="Button" parent="." unique_id=1480670264]
+layout_mode = 0
+offset_left = 602.0
+offset_top = 1.0
+offset_right = 724.0
+offset_bottom = 49.0
+button_mask = 7
+icon = ExtResource("4_pcmse")
+expand_icon = true
+
+[node name="erase_c" type="Button" parent="." unique_id=581235620]
+layout_mode = 0
+offset_left = 734.0
+offset_right = 859.0
+offset_bottom = 48.0
+button_mask = 7
+icon = ExtResource("5_g08yy")
+expand_icon = true
+
+[node name="acces_c" type="Button" parent="." unique_id=367328883]
+layout_mode = 0
+offset_left = 871.0
+offset_right = 996.0
+offset_bottom = 47.0
+button_mask = 7
+icon = ExtResource("6_3rp7p")
+expand_icon = true
+
+[node name="Newcat_erasecat" type="TextureRect" parent="." unique_id=1451629047]
+layout_mode = 0
+offset_left = 123.0
+offset_top = 76.0
+offset_right = 1007.0
+offset_bottom = 601.0
+mouse_filter = 2
+texture = ExtResource("7_cpdmc")
+expand_mode = 1
+
+[node name="ink_c" type="Button" parent="." unique_id=2027376124]
+layout_mode = 0
+offset_left = 1011.0
+offset_top = 1.0
+offset_right = 1122.0
+offset_bottom = 47.0
+button_mask = 7
+icon = ExtResource("8_cpdmc")
+expand_icon = true
