@@ -1,0 +1,30 @@
+name: Godot CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check-godot-project:
+    name: Godot Check (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Godot
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: "4.7.2"
+          use-dotnet: false
+
+      - name: Import project
+        run: godot --headless --path . --import
+
+      - name: Check project (headless)
+        run: godot --headless --path . --quit
